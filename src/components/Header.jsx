@@ -22,10 +22,6 @@ function Header() {
           <a href={`https://${resumeData.contact.github}`} target="_blank" rel="noopener noreferrer" className="contact-link">
             {resumeData.contact.github}
           </a>
-          {' | '}
-          <a href={`https://chriskulwikmusic.com`} target="_blank" rel="noopener noreferrer" className="contact-link">
-            chriskulwikmusic.com
-          </a>
         </p>
       </div>
     </header>

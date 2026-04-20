@@ -8,15 +8,12 @@ function Projects() {
         {resumeData.projects.map((project, index) => (
           <div key={index} className="project-item">
             <div className="project-header">
-              <h3 className="project-name">
-                {project.url ? (
-                  <a href={`https://${project.url}`} target="_blank" rel="noopener noreferrer">
-                    {project.name} ↗
-                  </a>
-                ) : (
-                  project.name
-                )}
-              </h3>
+              <h3 className="project-name">{project.name}</h3>
+              {project.url && (
+                <a href={`https://${project.url}`} target="_blank" rel="noopener noreferrer" className="project-url">
+                  {project.url} ↗
+                </a>
+              )}
             </div>
             <p className="project-description">{project.description}</p>
             <div className="tech-stack">

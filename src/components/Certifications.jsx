@@ -7,8 +7,10 @@ function Certifications() {
       <div className="certifications-list">
         {resumeData.certifications.map((cert, index) => (
           <div key={index} className="certification-item">
-            <h3 className="cert-name">{cert.name}</h3>
-            <p className="cert-date">{cert.date}</p>
+            <div className="cert-header">
+              <h3 className="cert-name">{cert.name}</h3>
+              <p className="cert-date">{cert.date}</p>
+            </div>
           </div>
         ))}
       </div>

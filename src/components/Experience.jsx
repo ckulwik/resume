@@ -8,10 +8,12 @@ function Experience() {
         {resumeData.experience.map((exp, index) => (
           <div key={index} className="experience-item">
             <div className="experience-header">
-              <h3 className="company">{exp.company}</h3>
+              <div className="company-info">
+                <h3 className="company">{exp.company}</h3>
+                <p className="location">{exp.location}</p>
+              </div>
               <span className="period">{exp.period}</span>
             </div>
-            <p className="location">{exp.location}</p>
             <p className="position">{exp.position}</p>
             <p className="description">{exp.description}</p>
             {exp.projects && exp.projects.length > 0 && (

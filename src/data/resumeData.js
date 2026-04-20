@@ -11,36 +11,44 @@ export const resumeData = {
   education: {
     school: "University of Michigan, Ann Arbor",
     degree: "B.S.",
-    period: "Sept 2014 – May 2018"
+    period: "Sept 2014 - May 2018"
   },
   skills: [
-    "React / Redux / Material UI",
-    "Vue.js 2 & 3 / Pinia / Vuetify",
+    "React",
+    "Redux",
+    "Material UI",
+    "Vue.js 2 & 3",
+    "Pinia",
+    "Vuetify",
     "React Native",
     "WCAG & Section 508 A11y",
     "Responsive Design",
     "Internationalization",
     "Micro Front-End Architecture",
-    "Cursor / GitHub Copilot",
+    "Cursor",
+    "GitHub Copilot",
     "Figma",
     "GraphQL",
     "AWS",
-    "TypeScript / JavaScript",
+    "TypeScript",
+    "JavaScript",
     "CSS / SCSS / SASS",
     "HTML5",
     "WebSocket API",
     "Webpack",
     "Jest",
-    "Git / GitHub / GitHub Actions",
+    "Git",
+    "GitHub",
+    "GitHub Actions",
     "CI / CD",
-    "Agile / Scrum Processes"
+    "Agile & Scrum Processes"
   ],
   experience: [
     {
       company: "Medicom Technologies Inc.",
       location: "Remote",
       position: "Senior Software Engineer",
-      period: "Feb 2022 – PRESENT",
+      period: "Feb 2022 - PRESENT",
       description: "Direct front-end architectural strategy using Vue.js, Pinia and Vuetify while managing full-stack delivery in a HealthTech AWS ecosystem. Function as a subject matter expert, providing mentorship to the engineering team and facilitating knowledge-sharing seminars on front-end best practices.",
       projects: [
         {
@@ -60,7 +68,7 @@ export const resumeData = {
       location: "Ann Arbor, MI",
       position: "Senior Developer",
       period: "May 2018 - Feb 2022",
-      description: "Contributed to multiple Front-End projects for high-profile clients at a leading software consulting company. Worked across diverse tech stacks, delivering robust, user-centric solutions tailored to client needs.",
+      description: "Contributed to multiple Front-End projects for high-profile clients at a leading software consulting company. Worked across diverse tech stacks, delivering robust, user-centric solutions tailored to client needs. Below is one of the many projects I worked on.",
       projects: [
         {
           name: "Etsy: Conversations Project",

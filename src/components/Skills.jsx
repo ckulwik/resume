@@ -1,4 +1,4 @@
-import { resumeData } from '../data/resumeData'
+import { resumeData } from '../data/resumeData';
 
 function Skills() {
   return (
@@ -6,11 +6,7 @@ function Skills() {
       <h2 className="section-title">Skills</h2>
       <div className="skills-grid">
         {resumeData.skills.map((skill, index) => (
-          <span
-            key={index}
-            className="skill-tag"
-            style={{ animationDelay: `${index * 0.05}s` }}
-          >
+          <span key={index} className="skill-tag">
             {skill}
           </span>
         ))}
