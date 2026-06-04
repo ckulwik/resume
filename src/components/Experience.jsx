@@ -9,8 +9,10 @@ function Experience() {
           <div key={index} className="experience-item">
             <div className="experience-header">
               <div className="company-info">
-                <h3 className="company">{exp.company}</h3>
-                <p className="location">{exp.location}</p>
+                <div className="company-line">
+                  <h3 className="company">{exp.company}</h3>
+                  <span className="company-location">{exp.location}</span>
+                </div>
               </div>
               <span className="period">{exp.period}</span>
             </div>

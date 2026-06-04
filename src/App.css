@@ -186,11 +186,29 @@ body {
   flex: 1;
 }
 
+.company-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.company-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
 .company {
   font-size: 1rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.1rem;
+  margin-bottom: 0;
+}
+
+.company-location {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .period {
@@ -206,11 +224,25 @@ body {
   margin-bottom: 0.1rem;
 }
 
+.position-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
 .position {
   color: var(--primary);
   font-weight: 600;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0;
   font-size: 0.9rem;
+}
+
+.position-location {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .description {
@@ -510,7 +542,7 @@ body {
   }
 
   .main-content {
-    gap: 15px;
+    gap: 10px;
   }
 
   .section-title {
@@ -555,6 +587,10 @@ body {
   .company {
     font-size: 9pt;
     margin-bottom: 0.05rem;
+  }
+
+  .company-location {
+    font-size: 7pt;
   }
 
   .period {
