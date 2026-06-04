@@ -32,7 +32,9 @@ export const resumeData = {
     "AWS",
     "TypeScript",
     "JavaScript",
+    "Node.js",
     "CSS / SCSS / SASS",
+    "Tailwind",
     "HTML5",
     "WebSocket API",
     "Webpack",
@@ -53,13 +55,13 @@ export const resumeData = {
       projects: [
         {
           name: "Micro Frontend Portal Project",
-          description: "Architected the migration of a legacy monolithic web portal to a Micro Front-End (MFE) architecture. Defined the technical roadmap, selected the framework, and mentored the development team through the transition to a more scalable, modular system. Built out CI/CD pipelines for automated deployments.",
-          techStack: ["Vue.js", "Vuetify", "Webpack Module Federation", "TypeScript", "AWS", "WebSocket API"]
+          description: "Architected the migration of a legacy monolithic web portal to a Micro Front-End (MFE) architecture, drastically improving scalability and usability . Defined the technical roadmap, selected the framework, and mentored the development team through the transition. Built automated CI/CD pipelines for rapid deployment, embracing an agile mindset to iterate on features quickly.",
+          techStack: ["Vue.js", "Vuetify", "Webpack Module Federation", "TypeScript", "AWS", "WebSocket API", "Jest"]
         },
         {
           name: "Medical Image Viewer",
           description: "Led the end-to-end integration and customization of an open-source medical image viewer, aligning it with company design systems and WCAG accessibility requirements while optimizing mobile performance.",
-          techStack: ["React", "TypeScript", "Vue.js"]
+          techStack: ["React", "TypeScript", "Vue.js", "Node.js"]
         }
       ]
     },
@@ -72,8 +74,8 @@ export const resumeData = {
       projects: [
         {
           name: "Etsy: Conversations Project",
-          description: "Developed the Front-End functionality and responsive UI for Etsy's buyer-seller communication tool, ensuring seamless performance and accessibility across mobile and desktop platforms.",
-          techStack: ["React", "Redux", "CSS", "JavaScript (ES6)"]
+          description: "Developed the front-end functionality and highly responsive UI for Etsy's buyer-seller communication tool, transforming high-fidelity UX mocks into a seamless, accessible product used by millions of active users. Utilized React, Redux, and advanced CSS methodologies to optimize cross-platform desktop and mobile performance.",
+          techStack: ["React", "Redux", "CSS", "JavaScript (ES6)", "Figma"]
         }
       ]
     }
@@ -82,8 +84,8 @@ export const resumeData = {
     {
       name: "Music Website",
       url: "chriskulwikmusic.com",
-      description: "Designed and developed a personal website to showcase original music. Implemented automated deployment using GitHub Actions and AWS, ensuring seamless updates and performance. Integrated a GraphQL API to fetch data about the songs.",
-      techStack: ["React", "AWS S3", "CloudFront", "Route 53", "GraphQL"]
+      description: "Designed and developed a fullstack personal music application to showcase original work and experiment with cutting-edge web methodologies. Utilized advanced styling methodologies to build highly responsive layouts that ensure a seamless user experience across mobile and desktop devices, and implemented automated deployment pipelines for continuous, seamless updates.",
+      techStack: ["React", "Tailwind CSS", "GraphQL", "AWS (S3, CloudFront, Route 53, Lambda)", "Git", "GitHub Actions"]
     }
   ],
   certifications: [
